@@ -1,0 +1,14 @@
+# Tenant-A / dev environment overrides
+spring:
+  datasource:
+    url: jdbc:postgresql://dev-db:5432/tenant_a_dev
+    hikari:
+      maximum-pool-size: 5
+
+logging:
+  level:
+    root: DEBUG
+    com.example: TRACE
+
+feature-flags:
+  dark-mode: true

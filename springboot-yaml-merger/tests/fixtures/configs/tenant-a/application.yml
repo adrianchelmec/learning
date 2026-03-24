@@ -1,0 +1,19 @@
+# Tenant-A overrides
+spring:
+  application:
+    name: my-app-tenant-a
+  datasource:
+    url: jdbc:postgresql://tenant-a-db:5432/tenant_a
+    username: tenant_a_user
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include:
+          - health
+          - info
+          - metrics
+
+feature-flags:
+  new-ui: true

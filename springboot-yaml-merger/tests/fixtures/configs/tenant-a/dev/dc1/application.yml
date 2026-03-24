@@ -1,0 +1,14 @@
+# Tenant-A / dev / dc1 datacenter overrides
+spring:
+  datasource:
+    url: jdbc:postgresql://dc1-dev-db.example.com:5432/tenant_a_dev
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include:
+          - health
+          - info
+          - metrics
+          - prometheus

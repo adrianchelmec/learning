@@ -1,0 +1,8 @@
+# Tenant-B / dev environment overrides
+spring:
+  datasource:
+    url: jdbc:postgresql://dev-db:5432/tenant_b_dev
+
+logging:
+  level:
+    root: DEBUG

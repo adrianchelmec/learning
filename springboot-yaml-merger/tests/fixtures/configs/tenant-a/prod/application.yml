@@ -1,0 +1,12 @@
+# Tenant-A / prod environment overrides
+spring:
+  datasource:
+    url: jdbc:postgresql://prod-db:5432/tenant_a_prod
+    hikari:
+      maximum-pool-size: 50
+      connection-timeout: 5000
+
+logging:
+  level:
+    root: WARN
+    com.example: INFO

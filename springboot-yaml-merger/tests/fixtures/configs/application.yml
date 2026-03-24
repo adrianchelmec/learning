@@ -1,0 +1,26 @@
+# Global defaults — applied to every tenant/env/datacenter
+spring:
+  application:
+    name: my-app
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+      connection-timeout: 30000
+
+logging:
+  level:
+    root: INFO
+    com.example: DEBUG
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include:
+          - health
+          - info
+
+feature-flags:
+  new-ui: false
+  dark-mode: false

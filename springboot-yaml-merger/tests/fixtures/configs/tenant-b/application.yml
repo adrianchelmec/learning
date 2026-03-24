@@ -1,0 +1,9 @@
+# Tenant-B overrides
+spring:
+  application:
+    name: my-app-tenant-b
+  datasource:
+    url: jdbc:postgresql://tenant-b-db:5432/tenant_b
+    username: tenant_b_user
+    hikari:
+      maximum-pool-size: 20

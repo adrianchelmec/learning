@@ -1,0 +1,4 @@
+# Tenant-A / prod / dc1 datacenter overrides
+spring:
+  datasource:
+    url: jdbc:postgresql://dc1-prod-db.example.com:5432/tenant_a_prod
